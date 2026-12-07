@@ -460,3 +460,40 @@ a {
         font-size: 16px;
     }
 }
+
+/* ARTICLE METADATA */
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin: -35px 0 30px;
+    color: var(--muted);
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+}
+
+.article-meta > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.article-meta time {
+    color: var(--text);
+}
+
+.article-meta .reading-time::before {
+    content: "•";
+    color: var(--accent);
+    margin-right: 5px;
+}
+
+@media (max-width: 600px) {
+    .article-meta {
+        gap: 8px 14px;
+        font-size: 10px;
+        margin-top: -25px;
+    }
+}
