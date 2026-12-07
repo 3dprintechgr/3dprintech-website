@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090d14">
+
+    <meta
+        name="description"
+        content="Μάθε τους βασικούς τύπους 3D εκτύπωσης: FDM, SLA, MSLA, DLP, SLS και MJF, πώς λειτουργούν και πού χρησιμοποιούνται."
+    >
+
+    <title>Ποιοι είναι οι βασικοί τύποι 3D εκτύπωσης; | 3D PrinTech</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="/articles/articles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+        <a class="brand" href="/">
+            <img src="/logo.png" alt="3D PrinTech">
+        </a>
+
+        <nav class="nav">
+            <a href="/">Αρχική</a>
+            <a href="/#work">Portfolio</a>
+            <a href="/#process">Η διαδικασία</a>
+            <a href="/#custom">Custom παραγγελία</a>
+            <a href="/articles/">Άρθρα</a>
+            <a href="/#contact">Επικοινωνία</a>
+        </nav>
+
+        <button class="lang" id="langToggle" type="button">
+            EN
+        </button>
+    </header>
+
+    <!-- ARTICLE -->
+
+    <main class="article-detail">
+
+        <article class="article-detail-inner">
+
+            <a class="back-to-articles" href="/articles/"
+                data-el="← Όλα τα άρθρα"
+                data-en="← All articles">
+                ← Όλα τα άρθρα
+            </a>
+
+            <div class="article-detail-category"
+                data-el="Τεχνολογία"
+                data-en="Technology">
+                Τεχνολογία
+            </div>
+
+            <div class="article-meta">
+
+                <span>
+                    <span class="meta-label"
+                        data-el="Δημοσιεύτηκε:"
+                        data-en="Published:">Δημοσιεύτηκε:</span>
+
+                    <time datetime="2026-12-08"
+                        data-el="8 Δεκεμβρίου 2026"
+                        data-en="December 8, 2026">
+                        8 Δεκεμβρίου 2026
+                    </time>
+                </span>
+
+                <span class="reading-time">
+                    <span data-el="6 λεπτά ανάγνωσης"
+                        data-en="6 min read">
+                        6 λεπτά ανάγνωσης
+                    </span>
+                </span>
+
+            </div>
+
+            <h1
+                data-el="Ποιοι είναι οι βασικοί τύποι 3D εκτύπωσης;"
+                data-en="What are the main types of 3D printing?">
+                Ποιοι είναι οι βασικοί τύποι 3D εκτύπωσης;
+            </h1>
+
+            <p class="article-intro"
+                data-el="Μια απλή παρουσίαση των τεχνολογιών FDM, SLA, MSLA, DLP, SLS και MJF και των διαφορών τους. Κάθε τεχνολογία έχει διαφορετικό τρόπο λειτουργίας, υλικά, πλεονεκτήματα και πεδία εφαρμογής."
+                data-en="A simple overview of FDM, SLA, MSLA, DLP, SLS and MJF technologies and their differences. Each technology has its own process, materials, advantages and applications.">
+                Μια απλή παρουσίαση των τεχνολογιών FDM, SLA, MSLA, DLP, SLS και MJF και των διαφορών τους. Κάθε τεχνολογία έχει διαφορετικό τρόπο λειτουργίας, υλικά, πλεονεκτήματα και πεδία εφαρμογής.
+            </p>
+
+            <!-- HERO IMAGE -->
+
+            <figure class="article-hero-image">
+                <img
+                    src="/articles/images/07-types-of-3d-printing.png"
+                    alt="Infographic comparing FDM, SLA, MSLA, DLP, SLS and MJF 3D printing technologies"
+                >
+
+                <figcaption
+                    data-el="Οι διαφορετικές τεχνολογίες 3D εκτύπωσης εξυπηρετούν διαφορετικές ανάγκες και εφαρμογές."
+                    data-en="Different 3D printing technologies serve different needs and applications.">
+                    Οι διαφορετικές τεχνολογίες 3D εκτύπωσης εξυπηρετούν διαφορετικές ανάγκες και εφαρμογές.
+                </figcaption>
+            </figure>
+
+            <!-- CONTENT -->
+
+            <div class="article-detail-body">
+
+                <section class="article-section">
+                    <h2
+                        data-el="FDM – Εκτύπωση με νήμα"
+                        data-en="FDM – Fused Deposition Modeling">
+                        FDM – Εκτύπωση με νήμα
+                    </h2>
+
+                    <p
+                        data-el="Η FDM είναι μία από τις πιο διαδεδομένες τεχνολογίες 3D εκτύπωσης. Ένα θερμαινόμενο ακροφύσιο λιώνει πλαστικό νήμα και το αποθέτει διαδοχικά σε λεπτές στρώσεις, μέχρι να σχηματιστεί το αντικείμενο. Χρησιμοποιείται συχνά με υλικά όπως PLA, PETG, ABS και TPU. Είναι κατάλληλη για πρωτότυπα, βάσεις, λειτουργικά εξαρτήματα και μικρές σειρές, προσφέροντας σχετικά χαμηλό κόστος και μεγάλη ποικιλία υλικών."
+                        data-en="FDM is one of the most widely used 3D printing technologies. A heated nozzle melts plastic filament and deposits it in successive layers until the object is formed. Common materials include PLA, PETG, ABS and TPU. It is often used for prototypes, holders, functional components and small production runs, offering relatively low cost and a wide choice of materials.">
+                        Η FDM είναι μία από τις πιο διαδεδομένες τεχνολογίες 3D εκτύπωσης. Ένα θερμαινόμενο ακροφύσιο λιώνει πλαστικό νήμα και το αποθέτει διαδοχικά σε λεπτές στρώσεις, μέχρι να σχηματιστεί το αντικείμενο. Χρησιμοποιείται συχνά με υλικά όπως PLA, PETG, ABS και TPU. Είναι κατάλληλη για πρωτότυπα, βάσεις, λειτουργικά εξαρτήματα και μικρές σειρές, προσφέροντας σχετικά χαμηλό κόστος και μεγάλη ποικιλία υλικών.
+                    </p>
+                </section>
+
+                <section class="article-section">
+                    <h2
+                        data-el="SLA – Στερεολιθογραφία"
+                        data-en="SLA – Stereolithography">
+                        SLA – Στερεολιθογραφία
+                    </h2>
+
+                    <p
+                        data-el="Η SLA χρησιμοποιεί φωτοευαίσθητη υγρή ρητίνη, η οποία στερεοποιείται όταν εκτεθεί σε κατάλληλη πηγή φωτός, συνήθως laser. Η διαδικασία δημιουργεί το αντικείμενο στρώση προς στρώση και μπορεί να αποδώσει πολύ λεπτομερή χαρακτηριστικά και λεία επιφάνεια. Χρησιμοποιείται σε μοντέλα με υψηλές απαιτήσεις λεπτομέρειας, πρωτότυπα, κοσμήματα και εφαρμογές όπου η εμφάνιση και η ακρίβεια έχουν ιδιαίτερη σημασία."
+                        data-en="SLA uses liquid photosensitive resin that solidifies when exposed to a suitable light source, typically a laser. The object is built layer by layer and can achieve very fine details and a smooth surface. It is used for highly detailed models, prototypes, jewellery and applications where appearance and precision are especially important.">
+                        Η SLA χρησιμοποιεί φωτοευαίσθητη υγρή ρητίνη, η οποία στερεοποιείται όταν εκτεθεί σε κατάλληλη πηγή φωτός, συνήθως laser. Η διαδικασία δημιουργεί το αντικείμενο στρώση προς στρώση και μπορεί να αποδώσει πολύ λεπτομερή χαρακτηριστικά και λεία επιφάνεια. Χρησιμοποιείται σε μοντέλα με υψηλές απαιτήσεις λεπτομέρειας, πρωτότυπα, κοσμήματα και εφαρμογές όπου η εμφάνιση και η ακρίβεια έχουν ιδιαίτερη σημασία.
+                    </p>
+                </section>
+
+                <section class="article-section">
+                    <h2
+                        data-el="MSLA – Φωτοπολυμερισμός με οθόνη LCD"
+                        data-en="MSLA – Masked Stereolithography">
+                        MSLA – Φωτοπολυμερισμός με οθόνη LCD
+                    </h2>
+
+                    <p
+                        data-el="Η MSLA χρησιμοποιεί επίσης φωτοευαίσθητη ρητίνη, αλλά αντί για laser αξιοποιεί μια οθόνη LCD ως μάσκα. Η οθόνη αφήνει το φως UV να περάσει μόνο από τα σημεία που αντιστοιχούν στο σχήμα της συγκεκριμένης στρώσης, με αποτέλεσμα να στερεοποιείται ολόκληρη η διατομή ταυτόχρονα. Έτσι μπορεί να συνδυάζει υψηλή λεπτομέρεια με γρήγορη έκθεση κάθε στρώσης. Ο Anycubic Photon Mono 4K της 3D PrinTech ανήκει σε αυτή την κατηγορία τεχνολογίας ρητίνης."
+                        data-en="MSLA also uses photosensitive resin, but instead of a laser it uses an LCD screen as a mask. The screen allows UV light through only where the current layer requires it, curing the entire cross-section at once. This can combine high detail with fast exposure per layer. The Anycubic Photon Mono 4K used by 3D PrinTech belongs to this resin-printing technology category.">
+                        Η MSLA χρησιμοποιεί επίσης φωτοευαίσθητη ρητίνη, αλλά αντί για laser αξιοποιεί μια οθόνη LCD ως μάσκα. Η οθόνη αφήνει το φως UV να περάσει μόνο από τα σημεία που αντιστοιχούν στο σχήμα της συγκεκριμένης στρώσης, με αποτέλεσμα να στερεοποιείται ολόκληρη η διατομή ταυτόχρονα. Έτσι μπορεί να συνδυάζει υψηλή λεπτομέρεια με γρήγορη έκθεση κάθε στρώσης. Ο Anycubic Photon Mono 4K της 3D PrinTech ανήκει σε αυτή την κατηγορία τεχνολογίας ρητίνης.
+                    </p>
+                </section>
+
+                <section class="article-section">
+                    <h2
+                        data-el="DLP – Ψηφιακή επεξεργασία φωτός"
+                        data-en="DLP – Digital Light Processing">
+                        DLP – Ψηφιακή επεξεργασία φωτός
+                    </h2>
+
+                    <p
+                        data-el="Η DLP λειτουργεί επίσης με φωτοευαίσθητη ρητίνη. Χρησιμοποιεί έναν ψηφιακό προβολέα για να προβάλλει την εικόνα κάθε στρώσης πάνω στη ρητίνη. Όπως και στην MSLA, μπορεί να πολυμερίζει μια ολόκληρη διατομή σε κάθε έκθεση, αλλά η εικόνα σχηματίζεται με διαφορετικό οπτικό σύστημα. Η ανάλυση και η ποιότητα εξαρτώνται από τα χαρακτηριστικά του προβολέα και την οπτική διάταξη του μηχανήματος."
+                        data-en="DLP also works with photosensitive resin. It uses a digital projector to display each layer's image onto the resin. Like MSLA, it can cure an entire cross-section in each exposure, but the image is formed through a different optical system. Resolution and quality depend on the projector's specifications and the machine's optical arrangement.">
+                        Η DLP λειτουργεί επίσης με φωτοευαίσθητη ρητίνη. Χρησιμοποιεί έναν ψηφιακό προβολέα για να προβάλλει την εικόνα κάθε στρώσης πάνω στη ρητίνη. Όπως και στην MSLA, μπορεί να πολυμερίζει μια ολόκληρη διατομή σε κάθε έκθεση, αλλά η εικόνα σχηματίζεται με διαφορετικό οπτικό σύστημα. Η ανάλυση και η ποιότητα εξαρτώνται από τα χαρακτηριστικά του προβολέα και την οπτική διάταξη του μηχανήματος.
+                    </p>
+                </section>
+
+                <section class="article-section">
+                    <h2
+                        data-el="SLS – Επιλεκτική πυροσυσσωμάτωση με laser"
+                        data-en="SLS – Selective Laser Sintering">
+                        SLS – Επιλεκτική πυροσυσσωμάτωση με laser
+                    </h2>
+
+                    <p
+                        data-el="Η SLS χρησιμοποιεί υλικό σε μορφή σκόνης, συνήθως πολυμερές όπως το nylon. Ένα laser θερμαίνει επιλεκτικά τα σημεία της σκόνης που αντιστοιχούν στη διατομή του αντικειμένου, ενώ η υπόλοιπη σκόνη παραμένει γύρω του και λειτουργεί ως φυσική υποστήριξη κατά την εκτύπωση. Αυτό επιτρέπει την κατασκευή σύνθετων γεωμετριών και λειτουργικών εξαρτημάτων χωρίς τα κλασικά υποστηρίγματα που συναντάμε σε άλλες τεχνολογίες."
+                        data-en="SLS uses material in powder form, commonly a polymer such as nylon. A laser selectively heats the powder areas corresponding to the object's cross-section, while the surrounding loose powder supports the part during printing. This makes it possible to produce complex geometries and functional components without the conventional support structures used in other technologies.">
+                        Η SLS χρησιμοποιεί υλικό σε μορφή σκόνης, συνήθως πολυμερές όπως το nylon. Ένα laser θερμαίνει επιλεκτικά τα σημεία της σκόνης που αντιστοιχούν στη διατομή του αντικειμένου, ενώ η υπόλοιπη σκόνη παραμένει γύρω του και λειτουργεί ως φυσική υποστήριξη κατά την εκτύπωση. Αυτό επιτρέπει την κατασκευή σύνθετων γεωμετριών και λειτουργικών εξαρτημάτων χωρίς τα κλασικά υποστηρίγματα που συναντάμε σε άλλες τεχνολογίες.
+                    </p>
+                </section>
+
+                <section class="article-section">
+                    <h2
+                        data-el="MJF – Multi Jet Fusion"
+                        data-en="MJF – Multi Jet Fusion">
+                        MJF – Multi Jet Fusion
+                    </h2>
+
+                    <p
+                        data-el="Η MJF είναι τεχνολογία κατασκευής με πολυμερική σκόνη. Μια κεφαλή εναποθέτει ειδικούς παράγοντες πάνω στη σκόνη, οι οποίοι καθορίζουν τις περιοχές που θα συνδεθούν, και στη συνέχεια εφαρμόζεται θερμική ενέργεια για να σχηματιστεί η στρώση. Η διαδικασία επαναλαμβάνεται μέχρι να ολοκληρωθεί το αντικείμενο. Χρησιμοποιείται κυρίως για λειτουργικά πλαστικά εξαρτήματα και παραγωγή μικρών ή μεσαίων σειρών με σταθερή ποιότητα."
+                        data-en="MJF is a polymer powder-based manufacturing technology. A printhead deposits special agents onto the powder to define the areas that will fuse, and thermal energy is then applied to form the layer. The process repeats until the object is complete. It is mainly used for functional plastic parts and small-to-medium production runs with consistent quality.">
+                        Η MJF είναι τεχνολογία κατασκευής με πολυμερική σκόνη. Μια κεφαλή εναποθέτει ειδικούς παράγοντες πάνω στη σκόνη, οι οποίοι καθορίζουν τις περιοχές που θα συνδεθούν, και στη συνέχεια εφαρμόζεται θερμική ενέργεια για να σχηματιστεί η στρώση. Η διαδικασία επαναλαμβάνεται μέχρι να ολοκληρωθεί το αντικείμενο. Χρησιμοποιείται κυρίως για λειτουργικά πλαστικά εξαρτήματα και παραγωγή μικρών ή μεσαίων σειρών με σταθερή ποιότητα.
+                    </p>
+                </section>
+
+                <section class="article-section">
+                    <h2
+                        data-el="Ποια τεχνολογία να επιλέξω;"
+                        data-en="Which technology should I choose?">
+                        Ποια τεχνολογία να επιλέξω;
+                    </h2>
+
+                    <p
+                        data-el="Δεν υπάρχει μία τεχνολογία που να είναι καλύτερη σε όλες τις περιπτώσεις. Η FDM είναι συχνά μια πρακτική και οικονομική επιλογή για λειτουργικά αντικείμενα και μεγαλύτερα εξαρτήματα. Οι τεχνολογίες ρητίνης, όπως SLA και MSLA, είναι κατάλληλες όταν προέχει η λεπτομέρεια και η λεία επιφάνεια. Οι SLS και MJF απευθύνονται συχνά σε πιο απαιτητικές εφαρμογές με πολυμερική σκόνη και σύνθετες γεωμετρίες. Η σωστή επιλογή εξαρτάται από τη χρήση, τις διαστάσεις, την αντοχή, την επιθυμητή εμφάνιση, την ποσότητα και τον διαθέσιμο προϋπολογισμό."
+                        data-en="No single technology is best for every situation. FDM is often a practical and economical choice for functional objects and larger parts. Resin technologies such as SLA and MSLA are suitable when fine detail and smooth surfaces are priorities. SLS and MJF are often used for more demanding powder-based polymer applications and complex geometries. The right choice depends on the intended use, dimensions, strength, desired appearance, quantity and available budget.">
+                        Δεν υπάρχει μία τεχνολογία που να είναι καλύτερη σε όλες τις περιπτώσεις. Η FDM είναι συχνά μια πρακτική και οικονομική επιλογή για λειτουργικά αντικείμενα και μεγαλύτερα εξαρτήματα. Οι τεχνολογίες ρητίνης, όπως SLA και MSLA, είναι κατάλληλες όταν προέχει η λεπτομέρεια και η λεία επιφάνεια. Οι SLS και MJF απευθύνονται συχνά σε πιο απαιτητικές εφαρμογές με πολυμερική σκόνη και σύνθετες γεωμετρίες. Η σωστή επιλογή εξαρτάται από τη χρήση, τις διαστάσεις, την αντοχή, την επιθυμητή εμφάνιση, την ποσότητα και τον διαθέσιμο προϋπολογισμό.
+                    </p>
+                </section>
+
+                <section class="article-section">
+                    <h2
+                        data-el="Οι τεχνολογίες της 3D PrinTech"
+                        data-en="The technologies at 3D PrinTech">
+                        Οι τεχνολογίες της 3D PrinTech
+                    </h2>
+
+                    <p
+                        data-el="Στην 3D PrinTech χρησιμοποιούμε εκτύπωση FDM για λειτουργικά αντικείμενα, εξαρτήματα, πρωτότυπα και εξατομικευμένες κατασκευές, καθώς και εκτύπωση ρητίνης MSLA για μοντέλα με αυξημένες απαιτήσεις λεπτομέρειας. Η επιλογή γίνεται με βάση τις ανάγκες κάθε έργου και όχι με την υπόθεση ότι μία μέθοδος ταιριάζει σε όλα."
+                        data-en="At 3D PrinTech, we use FDM printing for functional objects, components, prototypes and customized projects, as well as MSLA resin printing for models requiring a high level of detail. We choose the process according to each project's needs rather than assuming one method fits everything.">
+                        Στην 3D PrinTech χρησιμοποιούμε εκτύπωση FDM για λειτουργικά αντικείμενα, εξαρτήματα, πρωτότυπα και εξατομικευμένες κατασκευές, καθώς και εκτύπωση ρητίνης MSLA για μοντέλα με αυξημένες απαιτήσεις λεπτομέρειας. Η επιλογή γίνεται με βάση τις ανάγκες κάθε έργου και όχι με την υπόθεση ότι μία μέθοδος ταιριάζει σε όλα.
+                    </p>
+                </section>
+
+            </div>
+
+            <!-- CTA -->
+
+            <section class="article-cta">
+                <h2
+                    data-el="Δεν είσαι σίγουρος ποια τεχνολογία χρειάζεσαι;"
+                    data-en="Not sure which technology you need?">
+                    Δεν είσαι σίγουρος ποια τεχνολογία χρειάζεσαι;
+                </h2>
+
+                <p
+                    data-el="Στείλε μας την ιδέα, το αρχείο ή μια φωτογραφία του αντικειμένου που θέλεις να κατασκευάσεις. Θα εξετάσουμε τις απαιτήσεις και θα σου προτείνουμε την κατάλληλη λύση, μαζί με προσφορά χωρίς υποχρέωση."
+                    data-en="Send us your idea, file or a photo of the object you want to make. We will assess the requirements and recommend a suitable solution, along with a no-obligation quote.">
+                    Στείλε μας την ιδέα, το αρχείο ή μια φωτογραφία του αντικειμένου που θέλεις να κατασκευάσεις. Θα εξετάσουμε τις απαιτήσεις και θα σου προτείνουμε την κατάλληλη λύση, μαζί με προσφορά χωρίς υποχρέωση.
+                </p>
+
+                <a href="/#custom"
+                    data-el="Ζήτησε προσφορά"
+                    data-en="Request a quote">
+                    Ζήτησε προσφορά ↗
+                </a>
+            </section>
+
+        </article>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <a href="/">3D PrinTech</a>
+        <span>Ideas made tangible.</span>
+        <a href="/#custom">Ζήτησε προσφορά ↗</a>
+    </footer>
+
+    <!-- LANGUAGE SWITCH -->
+
+    <script>
+        const languageToggle = document.getElementById("langToggle");
+
+        let currentLanguage = "el";
+
+        languageToggle.addEventListener("click", () => {
+            currentLanguage = currentLanguage === "el" ? "en" : "el";
+
+            document.documentElement.lang = currentLanguage;
+
+            document.querySelectorAll("[data-el][data-en]").forEach(element => {
+                element.textContent = element.dataset[currentLanguage];
+            });
+
+            languageToggle.textContent = currentLanguage === "el" ? "EN" : "EL";
+        });
+    </script>
+
+</body>
+</html>
