@@ -127,6 +127,7 @@ function renderArticles() {
                 article.id === 'why-3d-printing'? '/articles/01-why-3d-printing.html': 
                 article.id === '3d-printing-materials'? '/articles/02-3d-printing-materials.html':
                 article.id === 'product-strength' ? '/articles/03-strength-of-3d-printed-products.html':
+                article.id === 'replacement-parts' ? '/articles/04-replacement-parts.html':
                 '/articles/article.html?id=' + article.id }">
                 
             <div class="article-card-top">
