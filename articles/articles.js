@@ -123,7 +123,16 @@ function renderArticles() {
     if (!articleList) return;
 
     articleList.innerHTML = articles.map((article, index) => `
-        <a class="article-card" href="/articles/article.html?id=${article.id}">
+            <a class="article-card" href="${
+                article.id === 'why-3d-printing'? '/articles/01-why-3d-printing.html': 
+                article.id === '3d-printing-materials'? '/articles/02-3d-printing-materials.html':
+                article.id === 'product-strength' ? '/articles/03-strength-of-3d-printed-products.html':
+                article.id === 'replacement-parts' ? '/articles/04-replacement-parts.html':
+                article.id === 'idea-to-object' ? '/articles/05-idea-to-object.html':
+                article.id === 'when-3d-printing-makes-sense' ? '/articles/06-when-3d-printing-makes-sense.html':
+                article.id === 'types-of-3d-printing' ? '/articles/07-types-of-3d-printing.html':
+                '/articles/article.html?id=' + article.id }">
+                
             <div class="article-card-top">
                 <span class="article-category">
                     ${article.category[currentLanguage]}
